@@ -18,8 +18,12 @@ class ResidentSocialWorkExtend(models.Model):
         string='Gestiones Área Social',
     )
 
+    @api.depends_context('uid')
     def _compute_social_work_counts(self):
         def counts_for(model):
+            # Sin permiso de lectura sobre el área social (p. ej. Administración) el contador es 0.
+            if not self.env[model].has_access('read'):
+                return {}
             groups = self.env[model]._read_group(
                 domain=[('resident_id', 'in', self.ids)],
                 groupby=['resident_id'],

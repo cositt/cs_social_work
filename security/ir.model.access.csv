@@ -1,4 +1,7 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_cs_social_session_all,cs.social.session - Acceso Total,model_cs_social_session,base.group_user,1,1,1,0
-access_cs_social_report_all,cs.social.report - Acceso Total,model_cs_social_report,base.group_user,1,1,1,0
-access_cs_social_procedure_all,cs.social.procedure - Acceso Total,model_cs_social_procedure,base.group_user,1,1,1,0
+access_clin_cs_social_session_all_dir,cs.social.session - Acceso Total [dir],model_cs_social_session,cs_piai.group_cs_direction,1,1,1,1
+access_clin_cs_social_session_all_soc,cs.social.session - Acceso Total [soc],model_cs_social_session,cs_piai.group_cs_social,1,1,1,0
+access_clin_cs_social_report_all_dir,cs.social.report - Acceso Total [dir],model_cs_social_report,cs_piai.group_cs_direction,1,1,1,1
+access_clin_cs_social_report_all_soc,cs.social.report - Acceso Total [soc],model_cs_social_report,cs_piai.group_cs_social,1,1,1,0
+access_clin_cs_social_procedure_all_dir,cs.social.procedure - Acceso Total [dir],model_cs_social_procedure,cs_piai.group_cs_direction,1,1,1,1
+access_clin_cs_social_procedure_all_soc,cs.social.procedure - Acceso Total [soc],model_cs_social_procedure,cs_piai.group_cs_social,1,1,1,0

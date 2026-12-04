@@ -1,6 +1,6 @@
 {
     'name': 'Centro Sanitario - Área Social',
-    'version': '1.0.2',
+    'version': '1.1.0',
     'category': 'Healthcare',
     'summary': 'Módulo para gestión de atenciones, informes sociales y gestiones del área social (trabajo social y educación social)',
     'author': 'Equilibrium Dev Team',
@@ -13,6 +13,7 @@
         'cs_patient_followup',
         'cs_psicology',
         'cs_medical_care',
+        'cs_piai',
     ],
     'data': [
         'security/ir.model.access.csv',
