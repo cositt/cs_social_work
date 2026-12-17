@@ -38,6 +38,7 @@ class SocialProcedure(models.Model):
             ("cita_externa", "Cita externa / acompañamiento"),
             ("recurso_social", "Recurso social / derivación"),
             ("judicial", "Judicial (tutela, incapacitación...)"),
+            ("sepe", "SEPE"),
             ("otro", "Otro"),
         ],
         string="Tipo de gestión",

@@ -163,6 +163,17 @@ class TestSocialReport(TestCsSocialWorkBase):
 
 class TestSocialProcedure(TestCsSocialWorkBase):
 
+    def test_procedure_type_sepe_available(self):
+        selection = dict(
+            self.env['cs.social.procedure']._fields['procedure_type'].get_description(self.env)['selection']
+        )
+        self.assertEqual(selection.get('sepe'), 'SEPE')
+        self.assertIn('otro', selection)
+
+    def test_create_procedure_type_sepe(self):
+        procedure = self._make_procedure(procedure_type='sepe')
+        self.assertEqual(procedure.procedure_type, 'sepe')
+
     def test_sequence_assigned_on_create(self):
         procedure = self._make_procedure()
         self.assertTrue(procedure.name.startswith('TS/GES/'))
