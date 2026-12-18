@@ -24,11 +24,11 @@
             <field name="arch" type="xml">
                 <form string="Gestión / trámite">
                     <header>
-                        <button name="action_start" string="Iniciar trámite" type="object" class="oe_highlight" invisible="state != 'pending'"/>
-                        <button name="action_wait" string="Esperando respuesta" type="object" invisible="state != 'in_progress'"/>
-                        <button name="action_mark_done" string="Completar" type="object" class="oe_highlight" invisible="state not in ('in_progress', 'waiting')"/>
-                        <button name="action_mark_cancelled" string="Cancelar" type="object" invisible="state in ('done', 'cancelled')"/>
-                        <button name="action_set_pending" string="Reabrir" type="object" invisible="state not in ('done', 'cancelled')"/>
+                        <button name="action_start" string="Iniciar trámite" type="object" groups="cs_piai.group_cs_social,cs_piai.group_cs_direction,base.group_system" class="oe_highlight" invisible="state != 'pending'"/>
+                        <button name="action_wait" string="Esperando respuesta" type="object" groups="cs_piai.group_cs_social,cs_piai.group_cs_direction,base.group_system" invisible="state != 'in_progress'"/>
+                        <button name="action_mark_done" string="Completar" type="object" groups="cs_piai.group_cs_social,cs_piai.group_cs_direction,base.group_system" class="oe_highlight" invisible="state not in ('in_progress', 'waiting')"/>
+                        <button name="action_mark_cancelled" string="Cancelar" type="object" groups="cs_piai.group_cs_social,cs_piai.group_cs_direction,base.group_system" invisible="state in ('done', 'cancelled')"/>
+                        <button name="action_set_pending" string="Reabrir" type="object" groups="cs_piai.group_cs_social,cs_piai.group_cs_direction,base.group_system" invisible="state not in ('done', 'cancelled')"/>
                         <field name="state" widget="statusbar" statusbar_visible="pending,in_progress,waiting,done"/>
                     </header>
                     <sheet>

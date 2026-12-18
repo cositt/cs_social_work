@@ -5,3 +5,7 @@ access_clin_cs_social_report_all_dir,cs.social.report - Acceso Total [dir],model
 access_clin_cs_social_report_all_soc,cs.social.report - Acceso Total [soc],model_cs_social_report,cs_piai.group_cs_social,1,1,1,0
 access_clin_cs_social_procedure_all_dir,cs.social.procedure - Acceso Total [dir],model_cs_social_procedure,cs_piai.group_cs_direction,1,1,1,1
 access_clin_cs_social_procedure_all_soc,cs.social.procedure - Acceso Total [soc],model_cs_social_procedure,cs_piai.group_cs_social,1,1,1,0
+access_clin_cs_social_procedure_read_psy,cs.social.procedure - lectura [psy],model_cs_social_procedure,cs_piai.group_cs_psychology,1,0,0,0
+access_clin_cs_social_procedure_read_med,cs.social.procedure - lectura [med],model_cs_social_procedure,cs_piai.group_cs_medical,1,0,0,0
+access_clin_cs_social_procedure_read_mon,cs.social.procedure - lectura [mon],model_cs_social_procedure,cs_piai.group_cs_monitor,1,0,0,0
+access_clin_cs_social_procedure_read_adm,cs.social.procedure - lectura [adm],model_cs_social_procedure,cs_piai.group_cs_admin_staff,1,0,0,0
